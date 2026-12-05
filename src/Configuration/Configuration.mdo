@@ -51,8 +51,11 @@
   <commonModules>CommonModule.ПолучениеДанныхAISV2</commonModules>
   <scheduledJobs>ScheduledJob.ПолучитьСудаAISV1</scheduledJobs>
   <scheduledJobs>ScheduledJob.ПолучитьСудаAISV2</scheduledJobs>
+  <constants>Constant.АдресAISCatcher</constants>
+  <constants>Constant.РежимИсточникаСудовV2</constants>
   <constants>Constant.ТокенOpenWaters</constants>
   <catalogs>Catalog.ОтслеживаемыеСудаV2</catalogs>
+  <enums>Enum.РежимыИсточникаСудовV2</enums>
   <dataProcessors>DataProcessor.КартаПодходаСудовV1</dataProcessors>
   <dataProcessors>DataProcessor.КартаПодходаСудовV2</dataProcessors>
   <informationRegisters>InformationRegister.НаборыКартыV2</informationRegisters>

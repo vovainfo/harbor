@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7d4a5163-f2c4-4e49-b487-aabce23a15ad">
+  <producedTypes>
+    <managerType typeId="e7518ac5-95eb-40bf-a718-80014f1c3dd4" valueTypeId="497b934e-e5a8-4754-824a-f365375d91ae"/>
+    <valueManagerType typeId="e7887d3f-5346-4d08-aac2-7d5d4be3c5a6" valueTypeId="214378f4-4753-4c00-bdba-65c4ca760785"/>
+    <valueKeyType typeId="13617776-282f-4a50-ad88-de0fdfa0e9f1" valueTypeId="ecf92d21-67e2-42e0-9f11-53678b660ada"/>
+  </producedTypes>
+  <name>АдресAISCatcher</name>
+  <synonym>
+    <key>ru</key>
+    <value>Адрес AIS-catcher</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>200</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

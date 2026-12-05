@@ -5,7 +5,7 @@
     <key>ru</key>
     <value>Получить суда AIS (V2)</value>
   </synonym>
-  <methodName>CommonModule.ПолучениеДанныхAISV2.ПолучитьСудаOpenWaters</methodName>
+  <methodName>CommonModule.ПолучениеДанныхAISV2.ПолучитьСуда</methodName>
   <use>true</use>
   <predefined>true</predefined>
 </mdclass:ScheduledJob>

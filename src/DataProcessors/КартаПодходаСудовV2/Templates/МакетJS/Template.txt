@@ -120,6 +120,7 @@
     var initial = window.__mapInitialData || {};
     var region = initial.region;
     var snapshot = initial.snapshot || null;
+    var attributionFallback = initial.attribution || 'Open Waters AIS';
     var cacheSet = initial.set || null;
     var seamarkLayers = initial.seamarkLayers || [];
     var SEAMARK_LAYER_IDS = seamarkLayers.map(function (layer) { return layer.id; });
@@ -581,7 +582,7 @@
 
     // Атрибуция снимка приходит из внешней сети: в контрол она попадает только экранированной.
     function updateAttribution() {
-        var text = snapshot && snapshot.attribution ? snapshot.attribution : 'Open Waters AIS';
+        var text = snapshot && snapshot.attribution ? snapshot.attribution : attributionFallback;
         if (text === attributionText) {
             return;
         }
@@ -1374,6 +1375,9 @@
         }
         if (op === 'updateVessels') {
             snapshot = command.snapshot || null;
+            if (command.attribution) {
+                attributionFallback = command.attribution;
+            }
             applySnapshot();
             return '';
         }

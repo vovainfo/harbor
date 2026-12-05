@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="57023f51-fa81-4f93-916a-ea30e397e2e8">
+  <producedTypes>
+    <refType typeId="86632a2e-a598-4ed7-bb6a-4376d9527bb9" valueTypeId="cfd97465-e423-4307-837c-5d7712645cbb"/>
+    <listType typeId="be076b6a-7619-462b-a47b-faadb3584568" valueTypeId="b42fffbb-1539-4df7-8840-179fa3dea906"/>
+    <managerType typeId="c0a38560-f13d-4b9a-8660-340fa860d199" valueTypeId="56a18cbf-0fca-4ac4-810a-56b0f9c48fe2"/>
+  </producedTypes>
+  <name>РежимыИсточникаСудовV2</name>
+  <synonym>
+    <key>ru</key>
+    <value>Режимы источника судов V2</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="5b92425a-39ef-4505-b9de-98c48e1c2d32">
+    <name>OpenWaters</name>
+    <synonym>
+      <key>ru</key>
+      <value>Только Open Waters</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="174f03cb-cfc8-44fc-9a7b-a02f8965990c">
+    <name>AISCatcher</name>
+    <synonym>
+      <key>ru</key>
+      <value>Только AIS-catcher</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3b8e6635-d8d8-4655-a905-0ca034f529e5">
+    <name>AISCatcherИOpenWaters</name>
+    <synonym>
+      <key>ru</key>
+      <value>AIS-catcher, затем Open Waters</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

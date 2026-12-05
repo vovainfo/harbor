@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="75c2a094-2530-4252-9090-f663ffd204b5">
+  <producedTypes>
+    <managerType typeId="8fc76641-e97c-45d6-bff9-31ab51be0206" valueTypeId="66ee04f6-a1e7-48c5-9f97-c2a805756569"/>
+    <valueManagerType typeId="f5752330-0724-4fa5-99d4-55e369550839" valueTypeId="26478669-09a3-4f89-b619-4d385632424a"/>
+    <valueKeyType typeId="2d89cff1-9378-404d-9404-fdba1a51d2fa" valueTypeId="55f435e9-d21d-437e-bc88-217dd9123d76"/>
+  </producedTypes>
+  <name>РежимИсточникаСудовV2</name>
+  <synonym>
+    <key>ru</key>
+    <value>Режим источника судов V2</value>
+  </synonym>
+  <type>
+    <types>EnumRef.РежимыИсточникаСудовV2</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>
